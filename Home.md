@@ -1,6 +1,6 @@
 # Propuesta de Arquitectura de Red y Esquema de Direccionamiento IP
 
-Bienvenido, en este curso, presentamos la topología de red propuesta, la distribución de servidores, la selección del sistema operativo, la zonificación de seguridad y el esquema de direccionamiento IP desarrollados mediante técnicas de subredes estructuradas para demostrar conceptos de redes y comunicación de datos en un entorno escalable.
+Bienvenido, en nuestro proyecto final del curso, presentamos la topología de red propuesta, la distribución de servidores, la selección del sistema operativo, la zonificación de seguridad y el esquema de direccionamiento IP desarrollados mediante técnicas de subredes estructuradas para demostrar conceptos de redes y comunicación de datos en un entorno escalable.
 
 ***
 ## Objetivo
