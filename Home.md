@@ -4,7 +4,7 @@ Bienvenido, en nuestro proyecto final del curso, presentamos la topología de re
 
 ***
 ## Objetivo
-Diseñar y proponer una arquitectura de red segura y escalable que permita una comunicación eficiente entre máquinas virtuales y dispositivos físicos mediante la implementación de zonas de seguridad, servicios distribuidos y un esquema de direccionamiento IP estructurado que utilice VLSM/FLSM.
+Diseñar e implementar una infraestructura de red empresarial segura y escalable para SurConnect IT Solutions, capaz de admitir comunicaciones segmentadas, autenticación centralizada, acceso controlado a Internet y distribución segura de servicios mediante tecnologías de virtualización y direccionamiento IP estructurado.
 
 ***
 ## Indice
