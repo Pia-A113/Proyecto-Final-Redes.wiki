@@ -22,8 +22,8 @@ Cisco Packet Tracer
 ***
 
 ## Nota
-Curso: Redes Y Comunicaciones de Datos
+**Curso:** Redes Y Comunicaciones de Datos
 
-Integrantes: Pia Aroor, Pablo Tamayo y Sebastian Quintero
+**Integrantes:** Pia Aroor, Pablo Tamayo y Sebastian Quintero
 
-Instructor: Juan Manuel Aranda Lopez King
+**Instructor:** Juan Manuel Aranda Lopez King
