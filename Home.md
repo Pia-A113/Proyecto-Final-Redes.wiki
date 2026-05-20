@@ -2,7 +2,7 @@
 # Proyecto Final — Redes y Comunicación de Datos 2026-1
 ## SurConnect IT Solutions — Diseño e Implementación de Red Empresarial
 
-**Equipo SPP** | Sebastián Quintero · Pía Aaror · Pablo Tamayo  
+**Equipo SPP** | Sebastián Quintero · Pía Aroor · Pablo Tamayo  
 **Repositorio:** https://github.com/Pia-A113/Proyecto-Final-Redes  
 **Entrega:** 19 de mayo de 2026 | **Sustentación:** 20 de mayo de 2026
 
